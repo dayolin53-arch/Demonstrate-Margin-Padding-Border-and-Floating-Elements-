@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html> 
+<head> 
+<title>Box Model and Positioning</title>
+<link rel="stylesheet" href="style.css"> 
+</head>
+<body> 
+<h2>CSS Box Model Demonstration</h2> 
+<div class="box"> 
+ThisboxdemonstratesMargin,Padding,andBorder. 
+</div> 
+<div class="left"> 
+Float Left 
+</div> 
+<div class="right"> 
+Float Right 
+</div> 
+</body>
+</html> 
+CSS Code (style.css) 
+body {
+font-family:
+} 
+h2 { 
+Arial, sans-serif; 
+text-align: center; 
+} 
+.box { 
+width:
+padding:
+margin:
+;
+;
+;
+border:
+background-color:
+300px 
+20px 
+30px 
+5px solid black; 
+lightblue; 
+} 
+.left { 
+width: 150phexi; ght:
+backgro1u0nd0-pcxol;or:
+float:left; 
+margin: 10px;
+text-align:center; 
+line-height: 100px;
+} 
+.right { 
+width: 
+height:
+150px 
+100px 
+;
+;
+background-color:
+float:
+;
+margin: 
+text-align:
+line-height:
+lightgreen; 
+lightcoral; 
+right 
+10px 
+center 
+100px 
+;
+} 
+;
+;
